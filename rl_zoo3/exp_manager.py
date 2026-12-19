@@ -966,8 +966,8 @@ class ExperimentManager:
 
         print("Number of finished trials: ", len(study.trials))
 
-        print("Best trial:")
         trial = study.best_trial
+        print("Best trial: ", trial.number)
 
         print("Value: ", trial.value)
 
